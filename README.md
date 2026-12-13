@@ -53,5 +53,8 @@ python -m streamlit run app.py
 ```
 
 ## Aplicativo online
+Acesse o dashboard interativo publicado no Render:
+
+https://sprint-marketing.onrender.com
 
 
